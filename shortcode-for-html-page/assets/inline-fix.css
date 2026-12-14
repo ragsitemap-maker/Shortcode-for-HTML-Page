@@ -1,0 +1,6 @@
+/* Page opt-in only. The root is shared by every section on this page. */
+@media (max-width: 1024px) {
+    html:has([data-sfhp-overflow-fix="yes"]) {
+        overflow-x: visible !important;
+    }
+}
